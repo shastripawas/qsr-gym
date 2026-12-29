@@ -1,0 +1,15 @@
+item,price,cost_ratio,per_order,mains,sides,breads,salads,sauces,drinks
+Single Main,3.0,0.35,0.1,1,0,0,0,0,0
+Side,2.5,0.25,0.1,0,1,0,0,0,0
+Bread,1.5,0.25,0.05,0,0,1,0,0,0
+Salad,3.5,0.35,0.08,0,0,0,1,0,0
+Extra Sauce,0.5,0.3,0.2,0,0,0,0,1,0
+Small Drink,2.0,0.1,0.1,0,0,0,0,0,1
+Large Drink,3.0,0.1,0.1,0,0,0,0,0,1
+Sandwich,5.0,0.3,0.15,1,0,1,0,1,0
+Sandwich Meal,8.0,0.3,0.2,1,1,1,0,1,1
+Small Meal,7.0,0.3,0.15,1,1,0,0,1,1
+Regular Meal,9.0,0.3,0.25,2,1,1,0,1,1
+Large Meal,12.0,0.35,0.1,3,1,1,1,2,1
+Sharing Box,24.0,0.4,0.05,8,2,2,0,4,0
+Party Box,45.0,0.4,0.01,16,4,4,0,8,0
