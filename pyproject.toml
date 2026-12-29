@@ -27,9 +27,7 @@ dependencies = ["simpy>=4.1,<4.2", "gymnasium>=1.0", "numpy>=1.26", "pandas>=2.0
 dev = ["pytest", "ruff"]
 train = ["stable-baselines3>=2.3"]
 
-# Uncomment and fill in once the repository exists.
-# [project.urls]
-# Repository = "https://github.com/OWNER/qsr-gym"
+# Repository = "https://github.com/shastripawas/qsr-gym"
 
 [tool.hatch.build.targets.wheel]
 packages = ["qsr_gym"]

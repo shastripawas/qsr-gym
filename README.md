@@ -10,9 +10,9 @@ fictional: the menu, prices, traffic, timings and staffing are invented.
 
 ## Install
 
-Not yet on PyPI. From a copy of this repository:
 
-    pip install -e .
+
+    pip install qsr-gym
 
 ```python
 import gymnasium as gym
